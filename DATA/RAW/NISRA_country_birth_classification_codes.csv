@@ -1,0 +1,38 @@
+dataset,label,code
+NISRA,Europe: United Kingdom: Northern Ireland,1
+NISRA,Europe: United Kingdom: England,2
+NISRA,Europe: United Kingdom: Scotland,3
+NISRA,Europe: United Kingdom: Wales,4
+NISRA,Europe: Republic of Ireland,5
+NISRA,Europe: Poland,6
+NISRA,Europe: Lithuania,7
+NISRA,Europe: Romania,8
+NISRA,Europe: Bulgaria,9
+NISRA,Europe: Germany,10
+NISRA,Europe: Portugal,11
+NISRA,Europe: Latvia,12
+NISRA,Europe: Slovakia,13
+NISRA,Europe: Hungary,14
+NISRA,Europe: Spain (including Canary Islands),15
+NISRA,Europe: Italy,16
+NISRA,Europe: France,17
+NISRA,Europe: Other EU Countries,18
+NISRA,Europe: Other Non-EU countries,19
+NISRA,Africa: South Africa,20
+NISRA,Africa: Nigeria,21
+NISRA,Africa: Zimbabwe,22
+NISRA,Africa: Other Africa,23
+NISRA,Middle East and Asia: India,24
+NISRA,Middle East and Asia: China,25
+NISRA,Middle East and Asia: Philippines,26
+NISRA,Middle East and Asia: East Timor,27
+NISRA,Middle East and Asia: Hong Kong (Special Administrative Region of China),28
+NISRA,Middle East and Asia: Syria,29
+NISRA,Middle East and Asia: Pakistan,30
+NISRA,Middle East and Asia: Other,31
+NISRA,"North America, Central America and Caribbean: United States",32
+NISRA,"North America, Central America and Caribbean: Canada",33
+NISRA,"North America, Central America and Caribbean: Other",34
+NISRA,South America,35
+NISRA,"Antarctica, Oceania and Other: Australia",36
+NISRA,"Antarctica, Oceania and Other: Other",37

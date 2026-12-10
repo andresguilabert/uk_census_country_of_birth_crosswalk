@@ -1,0 +1,59 @@
+dataset,label,code
+NRS,England,1
+NRS,Northern Ireland,2
+NRS,Scotland,3
+NRS,Wales,4
+NRS,UK part not specified,5
+NRS,Channel Islands and Isle of Man,6
+NRS,Republic of Ireland,7
+NRS,France,8
+NRS,Germany,9
+NRS,Greece,10
+NRS,Italy,11
+NRS,Netherlands,12
+NRS,Spain,13
+NRS,Other EU member countries,14
+NRS,Czech Republic,15
+NRS,Hungary,16
+NRS,Latvia,17
+NRS,Lithuania,18
+NRS,Poland,19
+NRS,Romania,20
+NRS,Slovakia,21
+NRS,EU accession countries,22
+NRS,Russia,23
+NRS,Turkey,24
+NRS,Other European countries (Non-EU),25
+NRS,North Africa,26
+NRS,Nigeria,27
+NRS,Other Central and Western Africa,28
+NRS,Kenya,29
+NRS,South Africa,30
+NRS,Zimbabwe,31
+NRS,Other South and Eastern Africa,32
+NRS,Iran,33
+NRS,Iraq,34
+NRS,Other Middle East,35
+NRS,China,36
+NRS,Hong Kong,37
+NRS,Other Eastern Asia,38
+NRS,Bangladesh,39
+NRS,India,40
+NRS,Pakistan,41
+NRS,Other Southern Asia,42
+NRS,Malaysia ,43
+NRS,Philippines,44
+NRS,Singapore,45
+NRS,Other South-East Asia,46
+NRS,Central Asia,47
+NRS,Canada,48
+NRS,United States of America,49
+NRS,Other North America,50
+NRS,Central America,51
+NRS,South America,52
+NRS,The Caribbean,53
+NRS,Australia,54
+NRS,New Zealand,55
+NRS,Other Antarctica and Oceania,56
+NRS,Other,57
+NRS,No code required - comprises schoolchildren and full-time students living away from home during term time.,-5
