@@ -1,0 +1,156 @@
+count,harmonised_category,global_label,match_type,dataset,label,code
+16,United Kingdom and Crown Dependencies,Northern Ireland,broad,NISRA,Europe: United Kingdom: Northern Ireland,1
+16,United Kingdom and Crown Dependencies,England,broad,NISRA,Europe: United Kingdom: England,2
+16,United Kingdom and Crown Dependencies,Scotland,broad,NISRA,Europe: United Kingdom: Scotland,3
+16,United Kingdom and Crown Dependencies,Wales,broad,NISRA,Europe: United Kingdom: Wales,4
+3,Republic of Ireland,Republic of Ireland,exact,NISRA,Europe: Republic of Ireland,5
+3,Poland,Poland,exact,NISRA,Europe: Poland,6
+3,Lithuania,Lithuania,exact,NISRA,Europe: Lithuania,7
+3,Romania,Romania,exact,NISRA,Europe: Romania,8
+18,Other EU Countries,Bulgaria,broad,NISRA,Europe: Bulgaria,9
+3,Germany,Germany,exact,NISRA,Europe: Germany,10
+18,Other EU Countries,Portugal,broad,NISRA,Europe: Portugal,11
+18,Other EU Countries,Latvia,broad,NISRA,Europe: Latvia,12
+18,Other EU Countries,Slovakia,broad,NISRA,Europe: Slovakia,13
+18,Other EU Countries,Hungary,broad,NISRA,Europe: Hungary,14
+3,Spain,Spain (including Canary Islands),exact,NISRA,Europe: Spain (including Canary Islands),15
+3,Italy,Italy,exact,NISRA,Europe: Italy,16
+3,France,France,exact,NISRA,Europe: France,17
+18,Other EU Countries,Other EU Countries,broad,NISRA,Europe: Other EU Countries,18
+6,Other Non-EU countries,Other Non-EU countries,exact,NISRA,Europe: Other Non-EU countries,19
+3,South Africa,South Africa,exact,NISRA,Africa: South Africa,20
+3,Nigeria,Nigeria,exact,NISRA,Africa: Nigeria,21
+3,Zimbabwe,Zimbabwe,exact,NISRA,Africa: Zimbabwe,22
+12,Other Africa,Other Africa,exact,NISRA,Africa: Other Africa,23
+3,India,India,exact,NISRA,Middle East and Asia: India,24
+3,China,China,exact,NISRA,Middle East and Asia: China,25
+3,Philippines,Philippines,exact,NISRA,Middle East and Asia: Philippines,26
+25,Other Middle East and Asia,East Timor,broad,NISRA,Middle East and Asia: East Timor,27
+3,Hong Kong,Hong Kong (Special Administrative Region of China),exact,NISRA,Middle East and Asia: Hong Kong (Special Administrative Region of China),28
+25,Other Middle East and Asia,Syria,broad,NISRA,Middle East and Asia: Syria,29
+3,Pakistan,Pakistan,exact,NISRA,Middle East and Asia: Pakistan,30
+25,Other Middle East and Asia,Other,broad,NISRA,Middle East and Asia: Other,31
+3,United States of America,United States,exact,NISRA,"North America, Central America and Caribbean: United States",32
+3,Canada,Canada,exact,NISRA,"North America, Central America and Caribbean: Canada",33
+8,"Other North America, Central America and Caribbean",Other,exact,NISRA,"North America, Central America and Caribbean: Other",34
+3,South America,South America,exact,NISRA,South America,35
+3,Australia,Australia,exact,NISRA,"Antarctica, Oceania and Other: Australia",36
+6,"Other Antarctica, Oceania and Other",Other,exact,NISRA,"Antarctica, Oceania and Other: Other",37
+16,United Kingdom and Crown Dependencies,England,broad,ONS,Europe: United Kingdom: England ,1
+16,United Kingdom and Crown Dependencies,Northern Ireland,broad,ONS,Europe: United Kingdom: Northern Ireland ,2
+16,United Kingdom and Crown Dependencies,Scotland,broad,ONS,Europe: United Kingdom: Scotland ,3
+16,United Kingdom and Crown Dependencies,Wales,broad,ONS,Europe: United Kingdom: Wales ,4
+16,United Kingdom and Crown Dependencies,Great Britain not otherwise specified,broad,ONS,Europe: United Kingdom: Great Britain not otherwise specified ,5
+16,United Kingdom and Crown Dependencies,United Kingdom not otherwise specified,exact,ONS,Europe: United Kingdom: United Kingdom not otherwise specified ,6
+3,Republic of Ireland,Ireland,exact,ONS,Europe: Other Europe: EU countries: Member countries in March 2001: Ireland ,7
+3,France,France,exact,ONS,Europe: Other Europe: EU countries: Member countries in March 2001: France ,8
+3,Germany,Germany,exact,ONS,Europe: Other Europe: EU countries: Member countries in March 2001: Germany ,9
+3,Italy,Italy,exact,ONS,Europe: Other Europe: EU countries: Member countries in March 2001: Italy ,10
+18,Other EU Countries,Portugal (including Madeira and the Azores),broad,ONS,Europe: Other Europe: EU countries: Member countries in March 2001: Portugal (including Madeira and the Azores) ,11
+3,Spain,Spain (including Canary Islands),exact,ONS,Europe: Other Europe: EU countries: Member countries in March 2001: Spain (including Canary Islands) ,12
+18,Other EU Countries,Other member countries in March 2001,broad,ONS,Europe: Other Europe: EU countries: Member countries in March 2001: Other member countries in March 2001 ,13
+3,Lithuania,Lithuania,exact,ONS,Europe: Other Europe: EU countries: Countries that joined the EU between April 2001 and March 2011: Lithuania ,14
+3,Poland,Poland,exact,ONS,Europe: Other Europe: EU countries: Countries that joined the EU between April 2001 and March 2011: Poland ,15
+3,Romania,Romania,exact,ONS,Europe: Other Europe: EU countries: Countries that joined the EU between April 2001 and March 2011: Romania ,16
+18,Other EU Countries,Other EU countries,broad,ONS,Europe: Other Europe: EU countries: Countries that joined the EU between April 2001 and March 2011: Other EU countries ,17
+18,Other EU Countries,Croatia,broad,ONS,Europe: Other Europe: EU countries: Countries that joined the EU between April 2011 and March 2021: Croatia ,18
+6,Other Non-EU countries,Turkey,broad,ONS,Europe: Other Europe: Rest of Europe: Turkey ,19
+6,Other Non-EU countries,Other Europe,broad,ONS,Europe: Other Europe: Rest of Europe: Other Europe ,20
+12,Other Africa,North Africa,broad,ONS,Africa: North Africa ,21
+12,Other Africa,Ghana,broad,ONS,Africa: Central and Western Africa: Ghana ,22
+3,Nigeria,Nigeria,exact,ONS,Africa: Central and Western Africa: Nigeria ,23
+12,Other Africa,Other Central and Western Africa,broad,ONS,Africa: Central and Western Africa: Other Central and Western Africa ,24
+12,Other Africa,Kenya,broad,ONS,Africa: South and Eastern Africa: Kenya ,25
+12,Other Africa,Somalia,broad,ONS,Africa: South and Eastern Africa: Somalia ,26
+3,South Africa,South Africa,exact,ONS,Africa: South and Eastern Africa: South Africa ,27
+3,Zimbabwe,Zimbabwe,exact,ONS,Africa: South and Eastern Africa: Zimbabwe ,28
+12,Other Africa,Other South and Eastern Africa,broad,ONS,Africa: South and Eastern Africa: Other South and Eastern Africa ,29
+12,Other Africa,Africa not otherwise specified,broad,ONS,Africa: Africa not otherwise specified ,30
+25,Other Middle East and Asia,Iran,broad,ONS,Middle East and Asia: Middle East: Iran ,31
+25,Other Middle East and Asia,Iraq,broad,ONS,Middle East and Asia: Middle East: Iraq ,32
+25,Other Middle East and Asia,Other Middle East,broad,ONS,Middle East and Asia: Middle East: Other Middle East ,33
+3,China,China,exact,ONS,Middle East and Asia: Eastern Asia: China ,34
+3,Hong Kong,Hong Kong (Special Administrative Region of China),exact,ONS,Middle East and Asia: Eastern Asia: Hong Kong (Special Administrative Region of China) ,35
+25,Other Middle East and Asia,Other Eastern Asia,broad,ONS,Middle East and Asia: Eastern Asia: Other Eastern Asia ,36
+25,Other Middle East and Asia,Afghanistan,broad,ONS,Middle East and Asia: Southern Asia: Afghanistan ,37
+3,India,India,exact,ONS,Middle East and Asia: Southern Asia: India ,38
+3,Pakistan,Pakistan,exact,ONS,Middle East and Asia: Southern Asia: Pakistan ,39
+25,Other Middle East and Asia,Bangladesh,broad,ONS,Middle East and Asia: Southern Asia: Bangladesh ,40
+25,Other Middle East and Asia,Sri Lanka,broad,ONS,Middle East and Asia: Southern Asia: Sri Lanka ,41
+25,Other Middle East and Asia,Other Southern Asia,broad,ONS,Middle East and Asia: Southern Asia: Other Southern Asia ,42
+3,Philippines,Philippines,exact,ONS,Middle East and Asia: South-East Asia: Philippines ,43
+25,Other Middle East and Asia,Malaysia,broad,ONS,Middle East and Asia: South-East Asia: Malaysia ,44
+25,Other Middle East and Asia,Singapore,broad,ONS,Middle East and Asia: South-East Asia: Singapore ,45
+25,Other Middle East and Asia,Other South-East Asia,broad,ONS,Middle East and Asia: South-East Asia: Other South-East Asia ,46
+25,Other Middle East and Asia,Central Asia,broad,ONS,Middle East and Asia: Central Asia ,47
+3,United States of America,United States,exact,ONS,The Americas and the Caribbean: North America: United States ,48
+3,Canada,Canada,exact,ONS,The Americas and the Caribbean: North America: Canada ,49
+8,"Other North America, Central America and Caribbean",Other North America,broad,ONS,The Americas and the Caribbean: North America: Other North America ,50
+8,"Other North America, Central America and Caribbean",All Central American countries,broad,ONS,The Americas and the Caribbean: Central America: All Central American countries ,51
+3,South America,All South American countries,exact,ONS,The Americas and the Caribbean: South America: All South American countries ,52
+8,"Other North America, Central America and Caribbean",Jamaica,broad,ONS,The Americas and the Caribbean: The Caribbean: Jamaica ,53
+8,"Other North America, Central America and Caribbean",Other Caribbean,broad,ONS,The Americas and the Caribbean: The Caribbean: Other Caribbean ,54
+3,Australia,Australia,exact,ONS,Antarctica and Oceania: Australasia: Australia ,55
+6,"Other Antarctica, Oceania and Other",New Zealand,broad,ONS,Antarctica and Oceania: Australasia: New Zealand ,56
+6,"Other Antarctica, Oceania and Other",Other Australasia,broad,ONS,Antarctica and Oceania: Australasia: Other Australasia ,57
+6,"Other Antarctica, Oceania and Other",Other Oceania and Antarctica,broad,ONS,Antarctica and Oceania: Other Oceania and Antarctica ,58
+2,Other,Other,broad,ONS,Other ,59
+2,Not applicable / Not coded,Does not apply,not_applicable,ONS,Does not apply,-8
+16,United Kingdom and Crown Dependencies,England,broad,NRS,England,1
+16,United Kingdom and Crown Dependencies,Northern Ireland,broad,NRS,Northern Ireland,2
+16,United Kingdom and Crown Dependencies,Scotland,broad,NRS,Scotland,3
+16,United Kingdom and Crown Dependencies,Wales,broad,NRS,Wales,4
+16,United Kingdom and Crown Dependencies,UK part not specified,broad,NRS,UK part not specified,5
+16,United Kingdom and Crown Dependencies,Channel Islands and Isle of Man,broad,NRS,Channel Islands and Isle of Man,6
+3,Republic of Ireland,Republic of Ireland,exact,NRS,Republic of Ireland,7
+3,France,France,exact,NRS,France,8
+3,Germany,Germany,exact,NRS,Germany,9
+18,Other EU Countries,Greece,broad,NRS,Greece,10
+3,Italy,Italy,exact,NRS,Italy,11
+18,Other EU Countries,Netherlands,broad,NRS,Netherlands,12
+3,Spain,Spain,exact,NRS,Spain,13
+18,Other EU Countries,Other EU member countries,broad,NRS,Other EU member countries,14
+18,Other EU Countries,Czech Republic,broad,NRS,Czech Republic,15
+18,Other EU Countries,Hungary,broad,NRS,Hungary,16
+18,Other EU Countries,Latvia,broad,NRS,Latvia,17
+3,Lithuania,Lithuania,exact,NRS,Lithuania,18
+3,Poland,Poland,exact,NRS,Poland,19
+3,Romania,Romania,exact,NRS,Romania,20
+18,Other EU Countries,Slovakia,broad,NRS,Slovakia,21
+18,Other EU Countries,EU accession countries,broad,NRS,EU accession countries,22
+6,Other Non-EU countries,Russia,broad,NRS,Russia,23
+6,Other Non-EU countries,Turkey,broad,NRS,Turkey,24
+6,Other Non-EU countries,Other European countries (Non-EU),broad,NRS,Other European countries (Non-EU),25
+12,Other Africa,North Africa,broad,NRS,North Africa,26
+3,Nigeria,Nigeria,exact,NRS,Nigeria,27
+12,Other Africa,Other Central and Western Africa,broad,NRS,Other Central and Western Africa,28
+12,Other Africa,Kenya,broad,NRS,Kenya,29
+3,South Africa,South Africa,exact,NRS,South Africa,30
+3,Zimbabwe,Zimbabwe,exact,NRS,Zimbabwe,31
+12,Other Africa,Other South and Eastern Africa,broad,NRS,Other South and Eastern Africa,32
+25,Other Middle East and Asia,Iran,broad,NRS,Iran,33
+25,Other Middle East and Asia,Iraq,broad,NRS,Iraq,34
+25,Other Middle East and Asia,Other Middle East,broad,NRS,Other Middle East,35
+3,China,China,exact,NRS,China,36
+3,Hong Kong,Hong Kong,exact,NRS,Hong Kong,37
+25,Other Middle East and Asia,Other Eastern Asia,broad,NRS,Other Eastern Asia,38
+25,Other Middle East and Asia,Bangladesh,broad,NRS,Bangladesh,39
+3,India,India,exact,NRS,India,40
+3,Pakistan,Pakistan,exact,NRS,Pakistan,41
+25,Other Middle East and Asia,Other Southern Asia,broad,NRS,Other Southern Asia,42
+25,Other Middle East and Asia,Malaysia,broad,NRS,Malaysia ,43
+3,Philippines,Philippines,exact,NRS,Philippines,44
+25,Other Middle East and Asia,Singapore,broad,NRS,Singapore,45
+25,Other Middle East and Asia,Other South-East Asia,broad,NRS,Other South-East Asia,46
+25,Other Middle East and Asia,Central Asia,broad,NRS,Central Asia,47
+3,Canada,Canada,exact,NRS,Canada,48
+3,United States of America,United States of America,exact,NRS,United States of America,49
+8,"Other North America, Central America and Caribbean",Other North America,broad,NRS,Other North America,50
+8,"Other North America, Central America and Caribbean",Central America,broad,NRS,Central America,51
+3,South America,South America,exact,NRS,South America,52
+8,"Other North America, Central America and Caribbean",The Caribbean,broad,NRS,The Caribbean,53
+3,Australia,Australia,exact,NRS,Australia,54
+6,"Other Antarctica, Oceania and Other",New Zealand,broad,NRS,New Zealand,55
+6,"Other Antarctica, Oceania and Other",Other Antarctica and Oceania,broad,NRS,Other Antarctica and Oceania,56
+2,Other,Other,broad,NRS,Other,57
+2,Not applicable / Not coded,No code required - comprises schoolchildren and full-time students living away from home during term time.,not_applicable,NRS,No code required - comprises schoolchildren and full-time students living away from home during term time.,-5

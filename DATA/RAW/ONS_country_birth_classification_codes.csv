@@ -1,0 +1,61 @@
+dataset,label,code
+ONS,Europe: United Kingdom: England ,1
+ONS,Europe: United Kingdom: Northern Ireland ,2
+ONS,Europe: United Kingdom: Scotland ,3
+ONS,Europe: United Kingdom: Wales ,4
+ONS,Europe: United Kingdom: Great Britain not otherwise specified ,5
+ONS,Europe: United Kingdom: United Kingdom not otherwise specified ,6
+ONS,Europe: Other Europe: EU countries: Member countries in March 2001: Ireland ,7
+ONS,Europe: Other Europe: EU countries: Member countries in March 2001: France ,8
+ONS,Europe: Other Europe: EU countries: Member countries in March 2001: Germany ,9
+ONS,Europe: Other Europe: EU countries: Member countries in March 2001: Italy ,10
+ONS,Europe: Other Europe: EU countries: Member countries in March 2001: Portugal (including Madeira and the Azores) ,11
+ONS,Europe: Other Europe: EU countries: Member countries in March 2001: Spain (including Canary Islands) ,12
+ONS,Europe: Other Europe: EU countries: Member countries in March 2001: Other member countries in March 2001 ,13
+ONS,Europe: Other Europe: EU countries: Countries that joined the EU between April 2001 and March 2011: Lithuania ,14
+ONS,Europe: Other Europe: EU countries: Countries that joined the EU between April 2001 and March 2011: Poland ,15
+ONS,Europe: Other Europe: EU countries: Countries that joined the EU between April 2001 and March 2011: Romania ,16
+ONS,Europe: Other Europe: EU countries: Countries that joined the EU between April 2001 and March 2011: Other EU countries ,17
+ONS,Europe: Other Europe: EU countries: Countries that joined the EU between April 2011 and March 2021: Croatia ,18
+ONS,Europe: Other Europe: Rest of Europe: Turkey ,19
+ONS,Europe: Other Europe: Rest of Europe: Other Europe ,20
+ONS,Africa: North Africa ,21
+ONS,Africa: Central and Western Africa: Ghana ,22
+ONS,Africa: Central and Western Africa: Nigeria ,23
+ONS,Africa: Central and Western Africa: Other Central and Western Africa ,24
+ONS,Africa: South and Eastern Africa: Kenya ,25
+ONS,Africa: South and Eastern Africa: Somalia ,26
+ONS,Africa: South and Eastern Africa: South Africa ,27
+ONS,Africa: South and Eastern Africa: Zimbabwe ,28
+ONS,Africa: South and Eastern Africa: Other South and Eastern Africa ,29
+ONS,Africa: Africa not otherwise specified ,30
+ONS,Middle East and Asia: Middle East: Iran ,31
+ONS,Middle East and Asia: Middle East: Iraq ,32
+ONS,Middle East and Asia: Middle East: Other Middle East ,33
+ONS,Middle East and Asia: Eastern Asia: China ,34
+ONS,Middle East and Asia: Eastern Asia: Hong Kong (Special Administrative Region of China) ,35
+ONS,Middle East and Asia: Eastern Asia: Other Eastern Asia ,36
+ONS,Middle East and Asia: Southern Asia: Afghanistan ,37
+ONS,Middle East and Asia: Southern Asia: India ,38
+ONS,Middle East and Asia: Southern Asia: Pakistan ,39
+ONS,Middle East and Asia: Southern Asia: Bangladesh ,40
+ONS,Middle East and Asia: Southern Asia: Sri Lanka ,41
+ONS,Middle East and Asia: Southern Asia: Other Southern Asia ,42
+ONS,Middle East and Asia: South-East Asia: Philippines ,43
+ONS,Middle East and Asia: South-East Asia: Malaysia ,44
+ONS,Middle East and Asia: South-East Asia: Singapore ,45
+ONS,Middle East and Asia: South-East Asia: Other South-East Asia ,46
+ONS,Middle East and Asia: Central Asia ,47
+ONS,The Americas and the Caribbean: North America: United States ,48
+ONS,The Americas and the Caribbean: North America: Canada ,49
+ONS,The Americas and the Caribbean: North America: Other North America ,50
+ONS,The Americas and the Caribbean: Central America: All Central American countries ,51
+ONS,The Americas and the Caribbean: South America: All South American countries ,52
+ONS,The Americas and the Caribbean: The Caribbean: Jamaica ,53
+ONS,The Americas and the Caribbean: The Caribbean: Other Caribbean ,54
+ONS,Antarctica and Oceania: Australasia: Australia ,55
+ONS,Antarctica and Oceania: Australasia: New Zealand ,56
+ONS,Antarctica and Oceania: Australasia: Other Australasia ,57
+ONS,Antarctica and Oceania: Other Oceania and Antarctica ,58
+ONS,Other ,59
+ONS,Does not apply* ,-8

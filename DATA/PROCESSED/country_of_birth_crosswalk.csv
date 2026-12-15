@@ -1,0 +1,156 @@
+dataset,source_code,source_category,harmonised_category,match_type,cardinality
+NISRA,1,Europe: United Kingdom: Northern Ireland,United Kingdom and Crown Dependencies,broad,n:1
+NISRA,10,Europe: Germany,Germany,exact,1:1
+NISRA,11,Europe: Portugal,Other EU Countries,broad,n:1
+NISRA,12,Europe: Latvia,Other EU Countries,broad,n:1
+NISRA,13,Europe: Slovakia,Other EU Countries,broad,n:1
+NISRA,14,Europe: Hungary,Other EU Countries,broad,n:1
+NISRA,15,Europe: Spain (including Canary Islands),Spain,exact,1:1
+NISRA,16,Europe: Italy,Italy,exact,1:1
+NISRA,17,Europe: France,France,exact,1:1
+NISRA,18,Europe: Other EU Countries,Other EU Countries,broad,n:1
+NISRA,19,Europe: Other Non-EU countries,Other Non-EU countries,exact,1:1
+NISRA,2,Europe: United Kingdom: England,United Kingdom and Crown Dependencies,broad,n:1
+NISRA,20,Africa: South Africa,South Africa,exact,1:1
+NISRA,21,Africa: Nigeria,Nigeria,exact,1:1
+NISRA,22,Africa: Zimbabwe,Zimbabwe,exact,1:1
+NISRA,23,Africa: Other Africa,Other Africa,exact,1:1
+NISRA,24,Middle East and Asia: India,India,exact,1:1
+NISRA,25,Middle East and Asia: China,China,exact,1:1
+NISRA,26,Middle East and Asia: Philippines,Philippines,exact,1:1
+NISRA,27,Middle East and Asia: East Timor,Other Middle East and Asia,broad,n:1
+NISRA,28,Middle East and Asia: Hong Kong (Special Administrative Region of China),Hong Kong,exact,1:1
+NISRA,29,Middle East and Asia: Syria,Other Middle East and Asia,broad,n:1
+NISRA,3,Europe: United Kingdom: Scotland,United Kingdom and Crown Dependencies,broad,n:1
+NISRA,30,Middle East and Asia: Pakistan,Pakistan,exact,1:1
+NISRA,31,Middle East and Asia: Other,Other Middle East and Asia,broad,n:1
+NISRA,32,"North America, Central America and Caribbean: United States",United States of America,exact,1:1
+NISRA,33,"North America, Central America and Caribbean: Canada",Canada,exact,1:1
+NISRA,34,"North America, Central America and Caribbean: Other","Other North America, Central America and Caribbean",exact,1:1
+NISRA,35,South America,South America,exact,1:1
+NISRA,36,"Antarctica, Oceania and Other: Australia",Australia,exact,1:1
+NISRA,37,"Antarctica, Oceania and Other: Other","Other Antarctica, Oceania and Other",exact,1:1
+NISRA,4,Europe: United Kingdom: Wales,United Kingdom and Crown Dependencies,broad,n:1
+NISRA,5,Europe: Republic of Ireland,Republic of Ireland,exact,1:1
+NISRA,6,Europe: Poland,Poland,exact,1:1
+NISRA,7,Europe: Lithuania,Lithuania,exact,1:1
+NISRA,8,Europe: Romania,Romania,exact,1:1
+NISRA,9,Europe: Bulgaria,Other EU Countries,broad,n:1
+NRS,-5,No code required - comprises schoolchildren and full-time students living away from home during term time.,Not applicable / Not coded,not_applicable,1:1
+NRS,1,England,United Kingdom and Crown Dependencies,broad,n:1
+NRS,10,Greece,Other EU Countries,broad,n:1
+NRS,11,Italy,Italy,exact,1:1
+NRS,12,Netherlands,Other EU Countries,broad,n:1
+NRS,13,Spain,Spain,exact,1:1
+NRS,14,Other EU member countries,Other EU Countries,broad,n:1
+NRS,15,Czech Republic,Other EU Countries,broad,n:1
+NRS,16,Hungary,Other EU Countries,broad,n:1
+NRS,17,Latvia,Other EU Countries,broad,n:1
+NRS,18,Lithuania,Lithuania,exact,1:1
+NRS,19,Poland,Poland,exact,1:1
+NRS,2,Northern Ireland,United Kingdom and Crown Dependencies,broad,n:1
+NRS,20,Romania,Romania,exact,1:1
+NRS,21,Slovakia,Other EU Countries,broad,n:1
+NRS,22,EU accession countries,Other EU Countries,broad,n:1
+NRS,23,Russia,Other Non-EU countries,broad,n:1
+NRS,24,Turkey,Other Non-EU countries,broad,n:1
+NRS,25,Other European countries (Non-EU),Other Non-EU countries,broad,n:1
+NRS,26,North Africa,Other Africa,broad,n:1
+NRS,27,Nigeria,Nigeria,exact,1:1
+NRS,28,Other Central and Western Africa,Other Africa,broad,n:1
+NRS,29,Kenya,Other Africa,broad,n:1
+NRS,3,Scotland,United Kingdom and Crown Dependencies,broad,n:1
+NRS,30,South Africa,South Africa,exact,1:1
+NRS,31,Zimbabwe,Zimbabwe,exact,1:1
+NRS,32,Other South and Eastern Africa,Other Africa,broad,n:1
+NRS,33,Iran,Other Middle East and Asia,broad,n:1
+NRS,34,Iraq,Other Middle East and Asia,broad,n:1
+NRS,35,Other Middle East,Other Middle East and Asia,broad,n:1
+NRS,36,China,China,exact,1:1
+NRS,37,Hong Kong,Hong Kong,exact,1:1
+NRS,38,Other Eastern Asia,Other Middle East and Asia,broad,n:1
+NRS,39,Bangladesh,Other Middle East and Asia,broad,n:1
+NRS,4,Wales,United Kingdom and Crown Dependencies,broad,n:1
+NRS,40,India,India,exact,1:1
+NRS,41,Pakistan,Pakistan,exact,1:1
+NRS,42,Other Southern Asia,Other Middle East and Asia,broad,n:1
+NRS,43,Malaysia,Other Middle East and Asia,broad,n:1
+NRS,44,Philippines,Philippines,exact,1:1
+NRS,45,Singapore,Other Middle East and Asia,broad,n:1
+NRS,46,Other South-East Asia,Other Middle East and Asia,broad,n:1
+NRS,47,Central Asia,Other Middle East and Asia,broad,n:1
+NRS,48,Canada,Canada,exact,1:1
+NRS,49,United States of America,United States of America,exact,1:1
+NRS,5,UK part not specified,United Kingdom and Crown Dependencies,broad,n:1
+NRS,50,Other North America,"Other North America, Central America and Caribbean",broad,n:1
+NRS,51,Central America,"Other North America, Central America and Caribbean",broad,n:1
+NRS,52,South America,South America,exact,1:1
+NRS,53,The Caribbean,"Other North America, Central America and Caribbean",broad,n:1
+NRS,54,Australia,Australia,exact,1:1
+NRS,55,New Zealand,"Other Antarctica, Oceania and Other",broad,n:1
+NRS,56,Other Antarctica and Oceania,"Other Antarctica, Oceania and Other",broad,n:1
+NRS,57,Other,Other,broad,1:1
+NRS,6,Channel Islands and Isle of Man,United Kingdom and Crown Dependencies,broad,n:1
+NRS,7,Republic of Ireland,Republic of Ireland,exact,1:1
+NRS,8,France,France,exact,1:1
+NRS,9,Germany,Germany,exact,1:1
+ONS,-8,Does not apply,Not applicable / Not coded,not_applicable,1:1
+ONS,1,Europe: United Kingdom: England,United Kingdom and Crown Dependencies,broad,n:1
+ONS,10,Europe: Other Europe: EU countries: Member countries in March 2001: Italy,Italy,exact,1:1
+ONS,11,Europe: Other Europe: EU countries: Member countries in March 2001: Portugal (including Madeira and the Azores),Other EU Countries,broad,n:1
+ONS,12,Europe: Other Europe: EU countries: Member countries in March 2001: Spain (including Canary Islands),Spain,exact,1:1
+ONS,13,Europe: Other Europe: EU countries: Member countries in March 2001: Other member countries in March 2001,Other EU Countries,broad,n:1
+ONS,14,Europe: Other Europe: EU countries: Countries that joined the EU between April 2001 and March 2011: Lithuania,Lithuania,exact,1:1
+ONS,15,Europe: Other Europe: EU countries: Countries that joined the EU between April 2001 and March 2011: Poland,Poland,exact,1:1
+ONS,16,Europe: Other Europe: EU countries: Countries that joined the EU between April 2001 and March 2011: Romania,Romania,exact,1:1
+ONS,17,Europe: Other Europe: EU countries: Countries that joined the EU between April 2001 and March 2011: Other EU countries,Other EU Countries,broad,n:1
+ONS,18,Europe: Other Europe: EU countries: Countries that joined the EU between April 2011 and March 2021: Croatia,Other EU Countries,broad,n:1
+ONS,19,Europe: Other Europe: Rest of Europe: Turkey,Other Non-EU countries,broad,n:1
+ONS,2,Europe: United Kingdom: Northern Ireland,United Kingdom and Crown Dependencies,broad,n:1
+ONS,20,Europe: Other Europe: Rest of Europe: Other Europe,Other Non-EU countries,broad,n:1
+ONS,21,Africa: North Africa,Other Africa,broad,n:1
+ONS,22,Africa: Central and Western Africa: Ghana,Other Africa,broad,n:1
+ONS,23,Africa: Central and Western Africa: Nigeria,Nigeria,exact,1:1
+ONS,24,Africa: Central and Western Africa: Other Central and Western Africa,Other Africa,broad,n:1
+ONS,25,Africa: South and Eastern Africa: Kenya,Other Africa,broad,n:1
+ONS,26,Africa: South and Eastern Africa: Somalia,Other Africa,broad,n:1
+ONS,27,Africa: South and Eastern Africa: South Africa,South Africa,exact,1:1
+ONS,28,Africa: South and Eastern Africa: Zimbabwe,Zimbabwe,exact,1:1
+ONS,29,Africa: South and Eastern Africa: Other South and Eastern Africa,Other Africa,broad,n:1
+ONS,3,Europe: United Kingdom: Scotland,United Kingdom and Crown Dependencies,broad,n:1
+ONS,30,Africa: Africa not otherwise specified,Other Africa,broad,n:1
+ONS,31,Middle East and Asia: Middle East: Iran,Other Middle East and Asia,broad,n:1
+ONS,32,Middle East and Asia: Middle East: Iraq,Other Middle East and Asia,broad,n:1
+ONS,33,Middle East and Asia: Middle East: Other Middle East,Other Middle East and Asia,broad,n:1
+ONS,34,Middle East and Asia: Eastern Asia: China,China,exact,1:1
+ONS,35,Middle East and Asia: Eastern Asia: Hong Kong (Special Administrative Region of China),Hong Kong,exact,1:1
+ONS,36,Middle East and Asia: Eastern Asia: Other Eastern Asia,Other Middle East and Asia,broad,n:1
+ONS,37,Middle East and Asia: Southern Asia: Afghanistan,Other Middle East and Asia,broad,n:1
+ONS,38,Middle East and Asia: Southern Asia: India,India,exact,1:1
+ONS,39,Middle East and Asia: Southern Asia: Pakistan,Pakistan,exact,1:1
+ONS,4,Europe: United Kingdom: Wales,United Kingdom and Crown Dependencies,broad,n:1
+ONS,40,Middle East and Asia: Southern Asia: Bangladesh,Other Middle East and Asia,broad,n:1
+ONS,41,Middle East and Asia: Southern Asia: Sri Lanka,Other Middle East and Asia,broad,n:1
+ONS,42,Middle East and Asia: Southern Asia: Other Southern Asia,Other Middle East and Asia,broad,n:1
+ONS,43,Middle East and Asia: South-East Asia: Philippines,Philippines,exact,1:1
+ONS,44,Middle East and Asia: South-East Asia: Malaysia,Other Middle East and Asia,broad,n:1
+ONS,45,Middle East and Asia: South-East Asia: Singapore,Other Middle East and Asia,broad,n:1
+ONS,46,Middle East and Asia: South-East Asia: Other South-East Asia,Other Middle East and Asia,broad,n:1
+ONS,47,Middle East and Asia: Central Asia,Other Middle East and Asia,broad,n:1
+ONS,48,The Americas and the Caribbean: North America: United States,United States of America,exact,1:1
+ONS,49,The Americas and the Caribbean: North America: Canada,Canada,exact,1:1
+ONS,5,Europe: United Kingdom: Great Britain not otherwise specified,United Kingdom and Crown Dependencies,broad,n:1
+ONS,50,The Americas and the Caribbean: North America: Other North America,"Other North America, Central America and Caribbean",broad,n:1
+ONS,51,The Americas and the Caribbean: Central America: All Central American countries,"Other North America, Central America and Caribbean",broad,n:1
+ONS,52,The Americas and the Caribbean: South America: All South American countries,South America,exact,1:1
+ONS,53,The Americas and the Caribbean: The Caribbean: Jamaica,"Other North America, Central America and Caribbean",broad,n:1
+ONS,54,The Americas and the Caribbean: The Caribbean: Other Caribbean,"Other North America, Central America and Caribbean",broad,n:1
+ONS,55,Antarctica and Oceania: Australasia: Australia,Australia,exact,1:1
+ONS,56,Antarctica and Oceania: Australasia: New Zealand,"Other Antarctica, Oceania and Other",broad,n:1
+ONS,57,Antarctica and Oceania: Australasia: Other Australasia,"Other Antarctica, Oceania and Other",broad,n:1
+ONS,58,Antarctica and Oceania: Other Oceania and Antarctica,"Other Antarctica, Oceania and Other",broad,n:1
+ONS,59,Other,Other,broad,1:1
+ONS,6,Europe: United Kingdom: United Kingdom not otherwise specified,United Kingdom and Crown Dependencies,exact,n:1
+ONS,7,Europe: Other Europe: EU countries: Member countries in March 2001: Ireland,Republic of Ireland,exact,1:1
+ONS,8,Europe: Other Europe: EU countries: Member countries in March 2001: France,France,exact,1:1
+ONS,9,Europe: Other Europe: EU countries: Member countries in March 2001: Germany,Germany,exact,1:1
